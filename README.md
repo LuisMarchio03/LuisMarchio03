@@ -1,235 +1,40 @@
-<div align="center">
+# Luís Gabriel Marchió Batista
 
-<!-- Animated Header -->
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=24&duration=3000&pause=1000&color=4A90E2&center=true&width=800&lines=Building+Scalable+Software+Architectures;Crafting+Elegant+Code+Solutions;Architecting+Distributed+Systems;Exploring+AI+%26+ML+Integration" alt="Typing SVG" />
+**Dev full stack pleno — backend, arquitetura, cloud & IA aplicada**
+Mineiros — GO, Brasil
 
-<br>
+Construo backend, arquitetura e cloud para sistemas que não podem cair: gestão hospitalar, ERP, CRM e plataformas de educação. Desde 2021 trabalho com sistemas em produção em domínios onde erro custa caro — hoje na Promédico Gestão Hospitalar.
 
-</div>
+> Sistema bom não aparece. Ele só funciona.
 
----
+## Como trabalho
 
-<div align="center">
+- **Backend e arquitetura primeiro**: problema e domínio antes da tecnologia, decisões que dá para explicar num quadro branco e código que outra pessoa consegue manter.
+- **Engenharia assistida por IA, com revisão humana**: Claude Code, Codex e Antigravity no fluxo diário, agentes e orquestração, MCP, RAG, skills/tools para agentes e prompt engineering como engenharia — especificação clara, contexto certo e validação de todo código gerado antes da entrega.
+- **Especializando-me** em arquitetura de software, cloud e cybersecurity.
 
-## 🚀 Luís Gabriel Marchió Batista
+## Stack
 
-**Software Architect in Progress** | **Backend Pleno** | **Tech Explorer**
+`Golang` · `Node.js` · `TypeScript` · `React` · `PostgreSQL` · `Docker` · `CI/CD` · `Cloud`
 
-<p>
-  <a href="https://linkedin.com/in/lmarchiodev"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://github.com/LuisMarchio03"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-  <a href="mailto:luis.marchio@email.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-</p>
+## Projetos em destaque
 
----
+- **[network-services](https://github.com/LuisMarchio03/network-services)** — serviços de rede do zero (DHCP, DNS, NTP, FTP, logs), Go + C, Docker Compose.
+- **[8-bit Chronicles](https://8-bit-chronicles-blog.vercel.app)** — blog onde escrevo sobre software sem filtro.
+- **[Portfólio](https://luismarchio-portfolio.vercel.app)** — trajetória, pesquisa (TCC/BrigidAI), serviços e projetos.
+- **Aloy** — assistente desktop experimental (voz e integrações locais).
 
-## 👨‍💻 About Me
+## Formação
 
-**Pleno Backend Developer** with 4+ years building scalable systems and architecting microservices. Passionate about clean code, distributed systems, and transforming complex problems into elegant solutions.
+Bacharel em Sistemas de Informação — UNIFIMES (Mineiros-GO), onde também fui monitor de algoritmos e dei aulas práticas de DevOps/CI/CD.
 
-Currently on a strategic trajectory toward **DevSecOps** and **Cloud Architecture**, combining hands-on development expertise with robust infrastructure and emerging AI/ML technologies.
+## Fora do código
 
-```yaml
-🎯 Current Focus:
-   - DevSecOps & Cloud-Native Security
-   - Kubernetes (CKA/CKS) & IaC (Terraform)
-   - Microservices & Event-Driven Architectures
-   - Machine Learning Integration in Healthcare
+Programação · Guitarra · Moto · Jogos
 
-📚 Education:
-   - B.S. in Information Systems (UNIFIMES)
-   - Research: MLOps Architecture for Parkinson's MRI Classification
+## Contato
 
-🏆 On Track For:
-   - CompTIA Security+
-   - CKA (Certified Kubernetes Administrator)
-   - CKS (Certified Kubernetes Security Specialist)
-```
-
-</div>
-
----
-
-## 💼 Tech Ecosystem
-
-<details open>
-<summary><b>🔧 Backend & Core Technologies</b></summary>
-<br>
-
-![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=c-sharp&logoColor=white)
-![.NET 6/7/8](https://img.shields.io/badge/.NET%206%2B-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-
-</details>
-
-<details>
-<summary><b>🎨 Frontend & Presentation</b></summary>
-<br>
-
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-
-</details>
-
-<details>
-<summary><b>🗄️ Databases & Data Systems</b></summary>
-<br>
-
-![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoft-sql-server&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-
-</details>
-
-<details>
-<summary><b>📡 Messaging & Event Systems</b></summary>
-<br>
-
-![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white)
-![Kafka](https://img.shields.io/badge/Apache%20Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
-![Azure Service Bus](https://img.shields.io/badge/Azure%20Service%20Bus-0078D4?style=flat-square&logo=microsoft-azure&logoColor=white)
-
-</details>
-
-<details>
-<summary><b>☁️ Cloud & DevOps</b></summary>
-<br>
-
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoft-azure&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![CI/CD](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white)
-
-</details>
-
-<details>
-<summary><b>🤖 AI & Machine Learning</b></summary>
-<br>
-
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-
-</details>
-
----
-
-## 📊 GitHub Metrics
-
-<div align="center">
-
-<table>
-  <tr>
-    <td>
-      <img src="https://github-readme-stats.vercel.app/api?username=LuisMarchio03&show_icons=true&theme=tokyonight&count_private=true&hide_border=true" alt="GitHub Stats"/>
-    </td>
-    <td>
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=LuisMarchio03&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
-    </td>
-  </tr>
-</table>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=LuisMarchio03&theme=tokyo-night&hide_border=true" alt="Contribution Graph"/>
-
-</div>
-
----
-
-## 🎯 Current Learning Path
-
-```
-╔══════════════════════════════════════════════════════════════╗
-║                 DEVSECOPS & CLOUD ROADMAP                    ║
-╠══════════════════════════════════════════════════════════════╣
-║                                                              ║
-║  PHASE 1: Security Foundations & AppSec                      ║
-║  ├─ 🔄 Networking, Linux & Crypto Basics                     ║
-║  ├─ 🔄 PortSwigger Web Security & OWASP Top 10               ║
-║  └─ 🎯 Goal: CompTIA Security+ Certification                 ║
-║                                                              ║
-║  PHASE 2: Infrastructure & Orchestration                     ║
-║  ├─ 🔄 Kubernetes Administration (K8s Architecture, RBAC)    ║
-║  ├─ 🔄 Infrastructure as Code (Terraform & GitLab CI)        ║
-║  └─ 🎯 Goal: CKA Certification                               ║
-║                                                              ║
-║  PHASE 3: DevSecOps Mastery                                  ║
-║  ├─ 🔄 Kubernetes Security Hardening (Kyverno/Falco)         ║
-║  ├─ 🔄 Secure Pipelines (Trivy, Semgrep, SBOM)               ║
-║  └─ 🎯 Goal: CKS Certification                               ║
-║                                                              ║
-╚══════════════════════════════════════════════════════════════╝
-```
-
----
-
-## 🔬 Featured Projects
-
-<div align="center">
-
-| Project | Description | Stack |
-|---------|-------------|-------|
-| **ALOY AI Assistant** | Intelligent voice assistant with Alexa integration and local deployment | Node.js, Python, Go |
-| **Parkinson's ML Model** | Deep Learning model for Parkinson's disease diagnosis | TensorFlow, Python, Research |
-
-</div>
-
----
-
-## 💡 Technical Interests
-
-<div align="center">
-
-```
-┌─────────────────────────────────────────────────────────────────────────┐
-│  🏗️  ARCHITECTURE          │  ☁️  CLOUD SYSTEMS       │  🤖  AI/ML     │
-│  • Design Patterns         │  • Azure Services         │  • NeuralNets  │
-│  • Microservices           │  • Kubernetes             │  • MLOps       │
-│  • CQRS & Event Sourcing   |  • Containerization       │  • Healthcare  │
-│  • API Design              │  • Infrastructure         │  • Computer    │
-│  • Scalability             │  • Security               │    Vision      │
-└─────────────────────────────────────────────────────────────────────────┘
-```
-
-</div>
-
----
-
-## 🌍 Languages
-
-- 🇧🇷 **Portuguese**: Native
-- 🇺🇸 **English**: Basic/Technical
-
----
-
-## 🎮 Beyond Code
-
-When not architecting systems, you'll find me:
-- 🎸 Learning and playing the electric guitar
-- 🎵 Exploring metal & rock subgenres
-- 🎮 Gaming
-- 📚 Reading about programming, mythologies, and classical Greek philosophy.
-- 🥋 Training Muay Thai
-- 🍳 Experimenting with recipes
-
----
-
-<div align="center">
-
-### 🤝 Let's Connect
-
-*Open to discussing architecture patterns, mentoring opportunities, and collaborative projects.*
-
-[![GitHub](https://img.shields.io/badge/GitHub-LuisMarchio03-181717?style=for-the-badge&logo=github)](https://github.com/LuisMarchio03)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/lmarchiodev)
-
-<img src="https://komarev.com/ghpvc/?username=LuisMarchio03&color=4A90E2&style=flat-square" alt="Profile Views" />
-
-
-</div>
+- Portfólio: https://luismarchio-portfolio.vercel.app
+- Blog: https://8-bit-chronicles-blog.vercel.app
+- Instagram: [@luis_marchio](https://instagram.com/luis_marchio)
+- E-mail: luisgabrielmarchio75@gmail.com
