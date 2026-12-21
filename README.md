@@ -87,7 +87,7 @@ Construo backend, arquitetura e cloud para **sistemas que não podem cair**: ges
 
 ### `05` — Fora do código
 
-`Programação` · `Guitarra` · `Moto` · `Jogos` — Mineiros, GO, Brasil.
+`Guitarra` · `Moto` · `Jogos` — Mineiros, GO, Brasil.
 
 ---
 
