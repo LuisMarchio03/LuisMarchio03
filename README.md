@@ -9,7 +9,7 @@
   <a href="https://instagram.com/luis_marchio"><img src="https://img.shields.io/badge/INSTAGRAM-%40luis__marchio-7A1626?style=flat-square&labelColor=141111" alt="Instagram"></a>
 </p>
 
-Construo backend, arquitetura e cloud para **sistemas que não podem cair**: gestão hospitalar, ERP, CRM e plataformas de educação. Desde 2021 trabalho com sistemas em produção em domínios onde erro custa caro — hoje em gestão hospitalar, depois de passar por Digital Software, Delivery ALPV e B9 Sistemas.
+Construo backend, arquitetura e cloud para **sistemas que não podem cair**: gestão hospitalar, ERP, CRM e plataformas de educação. Desde 2021 trabalho com sistemas em produção em domínios onde erro custa caro.
 
 > **Sistema bom não aparece. Ele só funciona.**
 
