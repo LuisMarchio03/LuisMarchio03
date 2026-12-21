@@ -9,7 +9,7 @@
   <a href="https://instagram.com/luis_marchio"><img src="https://img.shields.io/badge/INSTAGRAM-%40luis__marchio-7A1626?style=flat-square&labelColor=141111" alt="Instagram"></a>
 </p>
 
-Construo backend, arquitetura e cloud para **sistemas que não podem cair**: gestão hospitalar, ERP, CRM e plataformas de educação. Desde 2021 trabalho com sistemas em produção em domínios onde erro custa caro — hoje na **Promédico Gestão Hospitalar**, antes na Digital Software, Delivery ALPV e B9 Sistemas.
+Construo backend, arquitetura e cloud para **sistemas que não podem cair**: gestão hospitalar, ERP, CRM e plataformas de educação. Desde 2021 trabalho com sistemas em produção em domínios onde erro custa caro — hoje em gestão hospitalar, depois de passar por Digital Software, Delivery ALPV e B9 Sistemas.
 
 > **Sistema bom não aparece. Ele só funciona.**
 
@@ -24,6 +24,7 @@ Construo backend, arquitetura e cloud para **sistemas que não podem cair**: ges
 ### `02` — Stack
 
 <p>
+  <img src="https://img.shields.io/badge/C%23%20%2F%20.NET-141111?style=flat-square&logo=dotnet&logoColor=E9E2D4" alt="C# / .NET">
   <img src="https://img.shields.io/badge/Golang-141111?style=flat-square&logo=go&logoColor=E9E2D4" alt="Golang">
   <img src="https://img.shields.io/badge/Node.js-141111?style=flat-square&logo=nodedotjs&logoColor=E9E2D4" alt="Node.js">
   <img src="https://img.shields.io/badge/TypeScript-141111?style=flat-square&logo=typescript&logoColor=E9E2D4" alt="TypeScript">
