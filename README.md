@@ -78,10 +78,10 @@ Construo backend, arquitetura e cloud para **sistemas que não podem cair**: ges
   </tr>
 </table>
 
-### `04` — Pesquisa & ensino
+### `04` — Pesquisa & monitoria
 
-- **Bacharel em Sistemas de Informação — UNIFIMES** (2022–2025). TCC sobre microsserviços, escalabilidade e custo cloud-native aplicado a imagens médicas DICOM; **BrigidAI** segue em desenvolvimento a partir dele, sem validação clínica.
-- **Monitoria de Lógica** (176h, remunerada) e **aulas práticas de DevOps/CI/CD** durante a graduação; palestra de cibersegurança na XII Semana de Sistemas de Informação.
+- **Bacharel em Sistemas de Informação — UNIFIMES** (2022–2025). TCC (2025): *Arquitetura e MLOps para Classificação de Imagens de RM no Diagnóstico da Doença de Parkinson*; **BrigidAI** é a plataforma construída nele, prova de conceito sem validação clínica.
+- **Monitoria de Lógica** (176h, remunerada) durante a graduação; palestra de cibersegurança na XII Semana de Sistemas de Informação.
 - **Aloy** — assistente desktop experimental, meu laboratório pessoal de voz e integrações locais.
 - **Camada Nula** — canal sobre engenharia de software por dentro, em preparação.
 
